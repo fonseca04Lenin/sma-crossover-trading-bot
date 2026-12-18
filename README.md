@@ -1,5 +1,8 @@
 # SMA Crossover Trading Bot
 
+A small program that makes one simple trading decision each morning and writes down exactly why. It compares a stock's average price over the last 20 days with its average over the last 50 days. When the short average moves above the long one it buys a share, and when it moves below it sells. It runs on a practice account with pretend money, and it keeps a log so every decision can be checked later.
+
+
 An automated stock trading bot that trades a **moving average crossover strategy** on an [Alpaca](https://alpaca.markets) paper trading account. Every weekday at the market open it pulls recent price history, checks whether the 20-day average has crossed the 50-day average, and places a buy or sell order when it has. Every step is logged so each morning's decision can be audited later.
 
 > Runs against a **paper** (simulated) account by default. No real money is involved.
